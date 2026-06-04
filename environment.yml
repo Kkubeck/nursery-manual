@@ -2,18 +2,20 @@ name: nursery-manual
 channels:
   - conda-forge
 dependencies:
-  - python=3.9
-  - ipywidgets
+  # Pinned to a known-good Voilà/ipywidgets stack. These three MUST stay in
+  # lockstep — version drift between them is what made the widgets render as a
+  # perpetual spinner after a Binder image rebuild (2026-06). Do not unpin.
+  - python=3.11
+  - voila=0.5.8
+  - ipywidgets=8.1.5
+  - jupyterlab_widgets=3.0.13
+  # Supporting libs — safe to float, but feel free to pin if Binder drifts again.
+  - ipython
+  - ipykernel
   - pandas
   - matplotlib
   - numpy
-  - ipython
-  - ipykernel
-  - voila
   - lifelines
   - seaborn
   - scipy
   - altair
-
-
-

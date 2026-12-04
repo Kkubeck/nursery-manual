@@ -7,3 +7,12 @@ _build/
 
 # Ignore sensitive files
 sensitive_data/
+
+# Restricted collection data. Build inputs only, never committed.
+# Contains wild-collection coordinates for red-listed taxa, collector and
+# contact names. Keep these locally; the rendered site does not need them.
+data/Accession_1970to2025.csv
+data/accession-items-history_1970to2025.csv
+data/accession-items-history_2017to2025.csv
+data/CAT-current-UBCBG.csv
+data/totem_weather_with_year.csv

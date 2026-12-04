@@ -1,0 +1,42 @@
+---
+title: "Nursery Layout & Zones"
+---
+
+The nursery operates across four main compartments. Total tray capacity ranges from 249 to 399 trays depending on the season. Historical overhead photographs of the nursery are available in `images/historical_nursery/` covering 2004–2024.
+
+## Compartment Map
+
+*[To be completed: insert or link map/diagram of compartment positions relative to each other and the garden footprint]*
+
+## 7A
+
+*[To be completed: dimensions, primary use, bench or ground-level, heating/cooling, what plant material is kept here and when]*
+
+## 7B
+
+*[To be completed: dimensions, primary use, relationship to 7A, seasonal role]*
+
+## PHN — Propagation House North
+
+*[To be completed: dimensions, use, climate control, what stages of propagation it handles]*
+
+## PHS — Propagation House South
+
+PHS replaced the older PSH (Propagation House South, or "old PSH") structure around 2015.
+
+*[To be completed: dimensions, current use, how it differs functionally from the old PSH, climate control specifics]*
+
+## Outdoor Areas
+
+*[To be completed: outdoor bed locations, shade structures, acclimatization areas, seasonal storage zones]*
+
+## Seasonal Usage Patterns
+
+| Season | Typical Tray Count | Primary Activity |
+|--------|--------------------|-----------------|
+| Spring | *[To be completed]* | *[To be completed]* |
+| Summer | *[To be completed]* | *[To be completed]* |
+| Autumn | *[To be completed]* | *[To be completed]* |
+| Winter | 249–399 (range)    | Stratification; overwintering stock |
+
+*[To be completed: refine seasonal tray counts per compartment; note which compartments are empty/full by season]*

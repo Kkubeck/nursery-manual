@@ -1,0 +1,37 @@
+---
+title: "Safety & Chemical Handling"
+---
+
+Two chemicals are used regularly in nursery media preparation: Truban (fungicide) and AquaGro 2000 (wetting agent). Soil pasteurization and mandatory work surface disinfection are the primary sanitation controls.
+
+## Personal Protective Equipment
+
+*[To be completed: PPE requirements by task — media mixing, fungicide handling, pasteurization, pest treatments; glove types, respirator requirements, eye protection]*
+
+## Chemical Storage
+
+*[To be completed: storage location(s) in the nursery, temperature requirements, segregation of incompatible chemicals, SDS binder location, container labeling requirements]*
+
+## Handling Procedures
+
+| Chemical | Use | PPE Required | Notes |
+|----------|-----|--------------|-------|
+| Truban | Mixed into seed sowing medium as a fungicide | *[To be completed]* | Used only in seed sowing medium; other media mixes do not contain fungicide |
+| AquaGro 2000 | Wetting agent added to all media mixes | *[To be completed]* | *[To be completed: dilution rate, mixing method]* |
+| Work surface disinfectant | Sanitizing potting room surfaces before media mixing | *[To be completed]* | Required before any media preparation begins |
+
+*[To be completed: add any other chemicals (pesticides, herbicides, fertilizers) used in the nursery]*
+
+## Soil Pasteurization
+
+Pasteurized, screened soil is used in all nursery media mixes. Pasteurization reduces pathogen load without sterilizing the soil completely.
+
+*[To be completed: pasteurization temperature and duration, equipment used, cooling time before use, how to tell if a batch is ready]*
+
+## First Aid
+
+*[To be completed: location of first aid kit, eyewash station, emergency shower; procedures for skin/eye contact with fungicides or wetting agents; when to seek medical attention]*
+
+## Emergency Contacts
+
+*[To be completed: Poison Control BC (1-800-567-8911), UBC Campus Security, supervisor contacts, SDS access instructions]*

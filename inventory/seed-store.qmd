@@ -1,0 +1,7 @@
+---
+title: "Seed Store Inventory"
+---
+
+*Interactive seed store inventory — coming soon.*
+
+This tool will allow you to search the current seed store by accession number, taxon, or purpose.

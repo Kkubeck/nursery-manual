@@ -1,0 +1,38 @@
+---
+title: "Production Targets & Workflow"
+---
+
+The nursery operates to an annual production quota of 400 accessions, divided equally across four collection components. Plants are grown in standardized containers, one container type per accession item. Nursery tray capacity ranges from 249 to 399 trays depending on the season.
+
+## Annual Targets
+
+| Component | Annual Target | Notes |
+|-----------|--------------|-------|
+| Alpine | 100 accessions | *[To be completed: typical species, source regions, special requirements]* |
+| Asian | 100 accessions | *[To be completed]* |
+| North American | 100 accessions | *[To be completed]* |
+| Discretionary | 100 accessions | *[To be completed: who sets the discretionary list, how requests are made, priorities]* |
+| **Total** | **400 accessions** | |
+
+## Component Responsibilities
+
+*[To be completed: which curators or collection managers are responsible for each component; how the propagation request list is generated; deadline for submitting requests to the nursery each year]*
+
+## Workflow from Request to Garden
+
+*[To be completed: step-by-step from when a propagation request arrives to when a plant leaves the nursery — intake, sowing/sticking, labeling, accession item creation in IrisBG, growing on, quality check, outplanting or transfer to collection]*
+
+## Tracking Progress
+
+*[To be completed: how in-progress propagation is tracked during the year; what records are kept and where; how shortfalls are identified and communicated to collection managers]*
+
+## Seasonal Capacity
+
+Tray capacity varies across the four nursery compartments and changes with the season as material germinates, gets potted on, or is moved outdoors.
+
+| Season | Approximate Tray Capacity | Limiting Factor |
+|--------|--------------------------|----------------|
+| Peak (stratification season) | up to 399 trays | *[To be completed]* |
+| Off-peak | as low as 249 trays | *[To be completed]* |
+
+*[To be completed: breakdown by compartment (7A, 7B, PHN, PHS); how capacity is managed when demand exceeds available space]*

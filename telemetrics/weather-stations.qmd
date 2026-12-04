@@ -1,0 +1,41 @@
+---
+title: "Weather Stations"
+---
+
+## Totem Field Weather Station
+
+The Totem Field weather station provides continuous environmental data for the UBC campus area.
+
+### Data Streams
+
+| Parameter | Unit | Notes |
+|-----------|------|-------|
+| Air temperature (Ta) | °C | |
+| Relative humidity (RH) | % | |
+| Precipitation | mm | |
+| Global radiation | W/m² | Main sensor |
+| Soil temperature (10 cm) | °C | |
+| Soil temperature (20 cm) | °C | |
+| Soil temperature (40 cm) | °C | |
+| Wind speed | *[To be completed]* | |
+| Wind direction | *[To be completed]* | |
+
+### Data Access
+
+*[To be completed — where does the data live? How often is it updated? Who maintains the station?]*
+
+### Relevance to Nursery Operations
+
+*[To be completed — how does this data inform decisions? Frost warnings, watering schedules, moving plants outdoors, etc.]*
+
+## ARGUS System
+
+*[To be completed — what is the ARGUS weather station? Where is it located? What does it measure? How does it differ from or complement the Totem station?]*
+
+### Data Streams
+
+*[To be completed]*
+
+### Data Access
+
+*[To be completed]*

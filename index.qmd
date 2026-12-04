@@ -1,0 +1,17 @@
+---
+title: "UBCBG Nursery Manual"
+---
+
+A collection of standard operating procedures, recipes, and reference materials for the University of British Columbia Botanical Garden nursery.
+
+This manual is designed as a quick-reference tool. Use the search bar or the sidebar to find what you need.
+
+## Sections
+
+**Propagation** — Seed sowing, dormancy treatments, and transplanting procedures.
+
+**Planting Media** — Recipes for every potting mix used at the nursery, with ingredients, quantities, and mixing instructions.
+
+**Inventory** — Data entry workflows, space capacity calculations, and seed store inventory.
+
+**History** — An aerial photo timeline of the nursery site from 2004 to 2024.

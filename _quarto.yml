@@ -1,0 +1,59 @@
+project:
+  type: book
+  output-dir: _site
+
+book:
+  title: "UBCBG Nursery Manual"
+  author: "Kevin Kubeck"
+  date: last-modified
+  search: true
+  repo-url: https://github.com/Kkubeck/nursery-manual
+  chapters:
+    - index.qmd
+    - part: "Onboarding"
+      chapters:
+        - onboarding/accession-system.qmd
+        - onboarding/production-targets.qmd
+    - part: "Propagation"
+      chapters:
+        - propagation/seed-sowing.qmd
+        - propagation/cuttings.qmd
+        - propagation/dormancy.qmd
+        - propagation/seed-collection.qmd
+        - propagation/hardening-off.qmd
+        - propagation/transplanting.qmd
+    - part: "Planting Media"
+      chapters:
+        - media/recipes.qmd
+    - part: "Operations"
+      chapters:
+        - operations/watering.qmd
+        - operations/nursery-layout.qmd
+        - operations/annual-calendar.qmd
+        - operations/labeling.qmd
+        - operations/pest-disease.qmd
+    - part: "Inventory"
+      chapters:
+        - inventory/data-entry.qmd
+        - inventory/space-capacity.qmd
+        - inventory/seed-store.qmd
+    - part: "Equipment & Safety"
+      chapters:
+        - equipment/tools.qmd
+        - equipment/safety.qmd
+    - part: "Telemetrics"
+      chapters:
+        - telemetrics/data-overview.qmd
+        - telemetrics/weather-stations.qmd
+        - telemetrics/compartment-sensors.qmd
+    - part: "History"
+      chapters:
+        - history/overview.qmd
+
+bibliography: references.bib
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 3

@@ -1,0 +1,44 @@
+---
+title: "Pest & Disease Management"
+---
+
+Prevention through sanitation is the foundation of pest and disease management in the nursery. Fungicide is incorporated into the seed sowing medium as a preventive measure; other media do not contain fungicide.
+
+## Prevention
+
+- All work surfaces must be cleaned and disinfected before media is mixed
+- Only pasteurized, screened soil is used in media mixes
+- *[To be completed: inspection frequency, quarantine procedures for incoming plant material, exclusion practices for the greenhouse]*
+
+## Common Pests
+
+| Pest | Symptoms | Treatment |
+|------|----------|-----------|
+| *[To be completed]* | *[To be completed]* | *[To be completed]* |
+
+*[To be completed: fill in the pests Kevin encounters most frequently — fungus gnats, aphids, vine weevil, etc.]*
+
+## Common Diseases
+
+| Disease | Symptoms | Treatment |
+|---------|----------|-----------|
+| Damping off | Seedling stem collapse at soil line | Truban in sowing medium (preventive); remove affected seedlings |
+| *[To be completed]* | *[To be completed]* | *[To be completed]* |
+
+## Chemical Treatments
+
+| Chemical | Active Ingredient | Use | Notes |
+|----------|------------------|-----|-------|
+| Truban | *[To be completed]* | Mixed into seed sowing medium only | Only the sowing medium contains fungicide; other mixes do not |
+| *[To be completed]* | | | |
+
+*[To be completed: application rates, re-application intervals, pre-harvest intervals if applicable, registration status in BC]*
+
+## Biological Controls
+
+*[To be completed: any beneficial insects or organisms used — predatory mites, nematodes, etc. — and when/how they are deployed]*
+
+## Sanitation Protocols
+
+- Clean and disinfect all work surfaces before mixing media
+- *[To be completed: disinfectant products used, dilution rates, contact time, pot and tray washing procedure, schedule]*

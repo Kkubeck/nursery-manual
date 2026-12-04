@@ -1,0 +1,47 @@
+---
+title: "Annual Nursery Calendar"
+---
+
+The nursery targets 400 new accessions per year across four collection components. Timing of sowing is closely tied to stratification requirements: the month a seed is sown encodes its required stratification duration.
+
+## Monthly Overview
+
+| Month | Key Tasks | Notes |
+|-------|-----------|-------|
+| January | Sowing (90-day stratification material) | Seeds sown in January require ~90 days cold stratification |
+| February | Sowing (45-day stratification material) | Seeds sown in February require ~45 days cold stratification |
+| March | *[To be completed]* | |
+| April | *[To be completed]* | Spring germination monitoring begins |
+| May | *[To be completed]* | |
+| June | *[To be completed]* | |
+| July | *[To be completed]* | |
+| August | *[To be completed]* | |
+| September | *[To be completed]* | Seed collection season begins |
+| October | *[To be completed]* | Seed cleaning and processing |
+| November | Sowing (120-day stratification material) | Seeds sown in November require ~120 days cold stratification |
+| December | *[To be completed]* | |
+
+## Stratification Schedule
+
+Stratification duration is encoded in the sow month. Seeds requiring longer cold periods are sown earlier so that they complete stratification in time for spring germination.
+
+| Sow Month | Stratification Duration | Target Germination |
+|-----------|------------------------|-------------------|
+| November | 120 days | ~March |
+| January | 90 days | ~April |
+| February | 45 days | ~April |
+
+*[To be completed: add species-level examples for each stratification window; note any exceptions or species that require warm-then-cold or repeated cycles]*
+
+## Production Targets
+
+The nursery aims to propagate 400 accessions per year, distributed across four components:
+
+| Component | Annual Target |
+|-----------|--------------|
+| Alpine | 100 accessions |
+| Asian | 100 accessions |
+| North American | 100 accessions |
+| Discretionary | 100 accessions |
+
+*[To be completed: clarify how discretionary quota is allocated, who sets priorities, and how shortfalls are handled]*

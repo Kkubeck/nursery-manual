@@ -7,3 +7,8 @@ _build/
 
 # Ignore sensitive files
 sensitive_data/
+
+/.quarto/
+
+# Quarto render output
+_site/

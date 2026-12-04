@@ -1,0 +1,52 @@
+---
+title: "Understanding the Accession System"
+---
+
+The accession system is the backbone of the garden's plant records. Everything the nursery propagates is tied to an accession. Understanding the hierarchy and terminology is essential for anyone working with plant records at UBCBG.
+
+## What Is an Accession?
+
+An **accession** is a record of a plant received by the garden — one wild collection event, one seed packet, one cutting batch. It is the primary unit of documentation. Each accession has a unique accession number (AccNoFull).
+
+*[To be completed: show an example AccNoFull and explain the format (year, sequence, suffix structure)]*
+
+## Accessions vs Items
+
+| Level | What It Represents |
+|-------|--------------------|
+| Accession | The original source record (one wild collection, one seed lot, etc.) |
+| Accession Item | A physical instance derived from that accession (one pot, one planting location, one bed) |
+
+A single accession can have many accession items — for example, seeds from one collection split across multiple pots, or plants moved from the nursery to multiple garden beds.
+
+## Status Events
+
+Accession items move through a lifecycle tracked as status events:
+
+1. **Preparation** — material is being readied for propagation
+2. **Culturing** — item is actively being grown (in the nursery or in the ground)
+3. **Success** — item has reached a defined success threshold
+4. **Failure** — item did not survive or was written off
+5. **Observed** — item has been assessed/noted in the field
+
+*[To be completed: insert or link the propagation flow diagram showing status transitions; add any additional status codes used in IrisBG; note what triggers each transition]*
+
+## IrisBG Basics
+
+IrisBG replaced the previous BGAS system in 2016–2017. Records entered before this transition may follow older BGAS data conventions and field naming.
+
+*[To be completed: how to search for an accession, how to add a new accession item, how to record a status event, where to find the nursery-specific views/filters]*
+
+## Provenance Codes
+
+Provenance codes indicate the origin of the plant material:
+
+| Code | Meaning |
+|------|---------|
+| *[To be completed]* | *[To be completed]* |
+
+*[To be completed: list all provenance codes in use at UBCBG — wild-collected, cultivated source, garden-raised, etc.]*
+
+## Common Lookups
+
+*[To be completed: step-by-step instructions for the lookups nursery staff do most often — finding an accession by number, checking current status of an item, pulling a list of what's in propagation]*

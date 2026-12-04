@@ -1,0 +1,28 @@
+---
+title: "Compartment Sensors"
+---
+
+The nursery's four compartments (7A, 7B, PHN, PHS) have environmental sensors that monitor growing conditions.
+
+## Sensor Overview
+
+*[To be completed — what sensors are installed in each compartment? Temperature, humidity, light? Are they all the same or do some compartments have different setups?]*
+
+| Compartment | Sensors Installed | Data Logger | Notes |
+|-------------|-------------------|-------------|-------|
+| 7A | *[To be completed]* | *[To be completed]* | |
+| 7B | *[To be completed]* | *[To be completed]* | |
+| PHN | *[To be completed]* | *[To be completed]* | |
+| PHS | *[To be completed]* | *[To be completed]* | |
+
+## Reading the Data
+
+*[To be completed — how does a nursery worker access the sensor readings? Is there a display panel, a software interface, a web dashboard?]*
+
+## Alarm Thresholds
+
+*[To be completed — are there alerts for temperature extremes, humidity, ventilation failure? What should a worker do when an alarm triggers?]*
+
+## Maintenance
+
+*[To be completed — calibration schedule, battery replacement, who to contact for repairs]*

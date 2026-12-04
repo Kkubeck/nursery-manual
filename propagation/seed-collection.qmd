@@ -1,0 +1,31 @@
+---
+title: "Seed Collection & Processing"
+---
+
+Seeds arrive at the nursery either as wild-collected material or from commercial sources. Each origin type requires different handling assumptions.
+
+## Field Collection
+
+*[To be completed: collection protocols, timing relative to seed maturity, equipment used, quantity guidelines (how much collected per accession), permit or documentation requirements for wild collection]*
+
+## Cleaning & Processing
+
+*[To be completed: threshing, winnowing, wet processing for fleshy fruits, equipment used in the nursery]*
+
+**Inspection of small-seeded wild material:** Inspect a sample under the microscope before committing the batch to sowing. This allows assessment of seed fill and the presence of insect damage or empty seed coats.
+
+*[To be completed: microscope protocol, what to look for, threshold for proceeding vs discarding a batch]*
+
+## Drying
+
+*[To be completed: target moisture content, drying temperature and duration, equipment, packaging after drying]*
+
+## Storage Conditions
+
+- **Wild-collected material:** assume no better than 50% germination rate when planning sow quantities
+- **Commercial seed:** check the packaging date and stated germination percentage before use; adjust sow density accordingly
+- *[To be completed: storage temperature, humidity, container types, labeling of stored seed, duration limits before viability drops]*
+
+## Documentation & Labeling
+
+*[To be completed: what gets recorded at intake (collection date, collector, locality, quantity, lot number), how it links to an accession in IrisBG, label format for stored seed packets]*

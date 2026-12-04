@@ -1,0 +1,35 @@
+---
+title: "Plant Labeling Standards"
+---
+
+Consistent labeling is essential for tracking material through the propagation workflow and linking physical plants back to their accession records.
+
+## Label Format
+
+*[To be completed: physical label dimensions, material (plastic stake, tag, etc.), printing method (hand-written, printed), ink type for outdoor durability]*
+
+## Required Information
+
+Every label must include:
+
+- Plant name (scientific)
+- Accession number
+- Component
+- Sow date
+- Number of plants requested
+
+*[To be completed: exact format/order of fields on the label, abbreviations used, which name authority is followed for scientific names]*
+
+## Special Indicators
+
+- **Green dot** = split sowing: seeds from this accession have been distributed across multiple pots rather than concentrated in one
+
+*[To be completed: other symbols or color codes in use, what they indicate, where on the label they are placed]*
+
+## Label Placement
+
+*[To be completed: where in the pot or tray the label is inserted, orientation, how labels are handled when pots are grouped in wooden trays]*
+
+## Examples
+
+*[To be completed: insert 2–3 representative label examples showing the standard format, one with a green dot, one with a split sowing note]*

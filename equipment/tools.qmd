@@ -1,0 +1,33 @@
+---
+title: "Equipment & Tools"
+---
+
+The nursery uses a mix of mechanical and hand tools for media preparation, sowing, and container management. The choice of mixing method depends on media type — mechanical mixing for large batches; hand mixing on the potting room floor for alpine media.
+
+## Mixing Equipment
+
+- **Soil mixer** — mechanical mixer used for large-batch preparation of seedling medium and standard potting medium
+- **Hand mixing on potting room floor** — used for alpine media; *[To be completed: reason for hand-mixing alpine media specifically — proportion sensitivity, batch size, or ingredient fragility]*
+
+*[To be completed: soil mixer model/capacity, maintenance notes, cleaning procedure between batches]*
+
+## Screening & Preparation
+
+- **Screening equipment** — 0.5 mm mesh screen used to remove fines from peat or coco coir before incorporation into mixes
+- *[To be completed: screening procedure, what is done with the fines, which media components are screened and which are not]*
+
+## Sowing Tools
+
+- **Metal tamper** — used to level and firm the seed bed surface before sowing; use the weight of the tamper only — do not apply downward pressure
+- **Tweezers** — for placing seed precisely and cleaning up pot edges
+- **Dibber** — for pot edge cleanup and creating seed placement guides in the medium
+- *[To be completed: any other sowing tools — seed dispensers, sieves for covering seed, label-writing equipment]*
+
+## Containers & Trays
+
+- **Wooden trays** — standard tray unit holds 12 seed pots; used for transport and watering over the floor grate
+- *[To be completed: seed pot dimensions and material; other container types used for seedlings, cuttings, and established plants; source/supplier for containers]*
+
+## Maintenance Schedule
+
+*[To be completed: cleaning and inspection schedule for each piece of equipment; what gets cleaned after each use vs weekly vs seasonally; tool storage locations]*

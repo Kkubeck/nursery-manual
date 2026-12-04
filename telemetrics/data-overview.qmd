@@ -1,0 +1,26 @@
+---
+title: "Environmental Data Overview"
+---
+
+The nursery relies on several environmental data streams to inform cultivation decisions. This section provides an overview of what's available and where it lives.
+
+## Data Sources
+
+| Source | What It Measures | Location | Update Frequency |
+|--------|-----------------|----------|-----------------|
+| Totem Field Station | Air temp, RH, precip, solar radiation, soil temps, wind | UBC campus | *[To be completed]* |
+| ARGUS | *[To be completed]* | *[To be completed]* | *[To be completed]* |
+| Compartment sensors | *[To be completed]* | 7A, 7B, PHN, PHS | *[To be completed]* |
+
+## How Data Informs Nursery Decisions
+
+*[To be completed — connect the data streams to practical decisions: when to water, when to move plants, frost risk, ventilation, stratification temperature verification, etc.]*
+
+## Historical Data
+
+Weather data archives are available:
+
+- **Totem Field**: continuous records (see `data/totem_weather_with_year.csv` for a sample)
+- **UBC temperature records**: 1991–2002 climate data (`data/ubc_temperature91_02cl.csv`)
+
+*[To be completed — what other historical data exists? Is it useful for trend analysis, planning?]*

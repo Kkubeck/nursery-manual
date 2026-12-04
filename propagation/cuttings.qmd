@@ -1,0 +1,32 @@
+---
+title: "Cutting Propagation SOP"
+---
+
+Cuttings account for approximately 16% of nursery propagation work (16.3% of propagule types recorded in the PROP database). Key terminology from the propagation cards: **URCU** = unrooted cutting; **stuck** = the act of inserting a cutting into rooting medium.
+
+## Types of Cuttings
+
+*[To be completed: softwood, semi-hardwood, hardwood — which are used, when, and for which plant groups]*
+
+## When to Take Cuttings
+
+*[To be completed: seasonal timing by cutting type, phenological cues (bud stage, stem firmness), species-specific notes]*
+
+## Preparation
+
+*[To be completed: cutting length, node placement, basal wound, rooting hormone use, media preparation for rooting trays]*
+
+## Sticking
+
+"Sticking" is the nursery term for inserting a cutting into the rooting medium. Each cutting record in the propagation cards uses this terminology.
+
+- *[To be completed: technique — angle, depth, spacing, dibber use]*
+- *[To be completed: tray/container setup, labeling at time of sticking]*
+
+## Aftercare
+
+*[To be completed: misting frequency, humidity tent use, light levels, temperature requirements, when to check for rooting, first fertilizer application]*
+
+## Common Species & Notes
+
+*[To be completed: table of commonly propagated species by cutting, with timing, hormone rate, and notes on difficulty]*
